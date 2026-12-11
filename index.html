@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyatharshini.S — Aspiring Full Stack Developer</title>
+  <meta
+    name="description"
+    content="Professional developer profile for Priyatharshini.S, an aspiring Full Stack Developer and B.Sc. Computer Science student from Devakottai, Tamil Nadu, India."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="topbar" role="banner">
+    <div class="topbar-inner container">
+      <a href="#top" class="brand-badge">
+        <span class="brand-monogram" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">Priyatharshini.S</span>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Profile sections">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#objective" class="nav-link">Objective</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="main-layout container">
+    <!-- Hero Profile Card with Technology Cover Banner -->
+    <section class="card hero-card tilt-card" aria-label="Profile Header">
+      <div class="cover-banner-wrapper">
+        <div class="cover-grid" aria-hidden="true"></div>
+        <div class="cover-glow-primary" aria-hidden="true"></div>
+        <div class="cover-glow-secondary" aria-hidden="true"></div>
+        <div class="cover-orb cover-orb-a" aria-hidden="true"></div>
+        <div class="cover-orb cover-orb-b" aria-hidden="true"></div>
+
+        <!-- Subtle Coding Elements inside Banner -->
+        <div class="banner-content">
+          <div class="banner-code-pill">
+            <span class="code-dot"></span>
+            <code>&lt;FullStackDeveloper /&gt;</code>
+          </div>
+          <div class="banner-code-snippet" aria-hidden="true">
+            <span class="snippet-line"><span class="tok-key">const</span> developer = <span class="tok-str">"Priyatharshini.S"</span>;</span>
+            <span class="snippet-line"><span class="tok-key">const</span> stack = [<span class="tok-str">"HTML5"</span>, <span class="tok-str">"CSS3"</span>, <span class="tok-str">"JS"</span>, <span class="tok-str">"Python"</span>, <span class="tok-str">"C"</span>, <span class="tok-str">"SQL"</span>];</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-body">
+        <div class="avatar-row">
+          <div class="avatar-frame">
+            <img
+              src="assets/priyatharshini-profile.jpg"
+              alt="Profile photograph of Priyatharshini.S"
+              class="avatar-img"
+            />
+          </div>
+          <span class="student-badge">B.Sc. Computer Science Student</span>
+        </div>
+
+        <h1 class="profile-name">Priyatharshini.S</h1>
+        <p class="profile-headline">
+          Aspiring Full Stack Developer | B.Sc. Computer Science Student | Technology Enthusiast
+        </p>
+        <p class="profile-location">Devakottai, Tamil Nadu, India</p>
+      </div>
+    </section>
+
+    <!-- Main Content Grid -->
+    <div class="content-grid">
+      <div class="primary-column">
+        <!-- About Me -->
+        <section class="card section-card tilt-card" id="about" aria-labelledby="about-heading">
+          <div class="section-label-row">
+            <h2 id="about-heading" class="section-title">About Me</h2>
+            <span class="code-tag" aria-hidden="true">01 // bio</span>
+          </div>
+          <p class="simple-text">
+            I am a passionate Computer Science student interested in software development, web technologies, and problem-solving. I enjoy learning new programming languages, exploring innovative technologies, and building creative projects. My ambition is to become a skilled Full Stack Developer and create impactful real-world applications.
+          </p>
+        </section>
+
+        <!-- Technical Skills -->
+        <section class="card section-card" id="skills" aria-labelledby="skills-heading">
+          <div class="section-head">
+            <div>
+              <h2 id="skills-heading" class="section-title">Technical Skills</h2>
+            </div>
+            <div class="filter-pills" role="tablist" aria-label="Filter skills">
+              <button type="button" class="pill-tab active" data-skill-filter="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="pill-tab" data-skill-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+              <button type="button" class="pill-tab" data-skill-filter="programming" role="tab" aria-selected="false">Programming</button>
+              <button type="button" class="pill-tab" data-skill-filter="database" role="tab" aria-selected="false">Database</button>
+            </div>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card tilt-card" data-category="programming">
+              <span class="skill-chip">C</span>
+              <h3 class="skill-name">C Programming</h3>
+              <p class="skill-note">Core programming &amp; logic</p>
+            </article>
+
+            <article class="skill-card tilt-card" data-category="programming">
+              <span class="skill-chip">PY</span>
+              <h3 class="skill-name">Python</h3>
+              <p class="skill-note">Scripting &amp; problem-solving</p>
+            </article>
+
+            <article class="skill-card tilt-card" data-category="frontend">
+              <span class="skill-chip">HTML5</span>
+              <h3 class="skill-name">HTML5</h3>
+              <p class="skill-note">Clean semantic markup</p>
+            </article>
+
+            <article class="skill-card tilt-card" data-category="frontend">
+              <span class="skill-chip">CSS3</span>
+              <h3 class="skill-name">CSS3</h3>
+              <p class="skill-note">Responsive modern layouts</p>
+            </article>
+
+            <article class="skill-card tilt-card" data-category="frontend">
+              <span class="skill-chip">JS</span>
+              <h3 class="skill-name">JavaScript</h3>
+              <p class="skill-note">Interactive web behavior</p>
+            </article>
+
+            <article class="skill-card tilt-card" data-category="database">
+              <span class="skill-chip">SQL</span>
+              <h3 class="skill-name">SQL</h3>
+              <p class="skill-note">Relational queries &amp; tables</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="card section-card" id="projects" aria-labelledby="projects-heading">
+          <div class="section-label-row">
+            <h2 id="projects-heading" class="section-title">Projects</h2>
+            <span class="code-tag" aria-hidden="true">03 // builds</span>
+          </div>
+
+          <div class="projects-list">
+            <article class="project-card tilt-card">
+              <h3 class="project-title">Personal Developer Profile</h3>
+              <p class="simple-text">
+                Responsive web profile built with clean semantic markup, subtle gradient branding, and interactive skill filtering.
+              </p>
+              <div class="project-tags">
+                <span class="tech-pill">HTML5</span>
+                <span class="tech-pill">CSS3</span>
+                <span class="tech-pill">JavaScript</span>
+              </div>
+            </article>
+
+            <article class="project-card tilt-card">
+              <h3 class="project-title">Relational Database Practice</h3>
+              <p class="simple-text">
+                Structured SQL tables and queries for organizing and retrieving student records cleanly.
+              </p>
+              <div class="project-tags">
+                <span class="tech-pill">SQL</span>
+              </div>
+            </article>
+
+            <article class="project-card tilt-card">
+              <h3 class="project-title">Programming &amp; Logic Exercises</h3>
+              <p class="simple-text">
+                Console programs practicing functions, arrays, and problem-solving fundamentals.
+              </p>
+              <div class="project-tags">
+                <span class="tech-pill">C Programming</span>
+                <span class="tech-pill">Python</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <!-- Sidebar Column -->
+      <aside class="sidebar-column" aria-label="Profile Summary">
+        <section class="card section-card objective-card tilt-card" id="objective" aria-labelledby="objective-heading">
+          <h2 id="objective-heading" class="section-title">Career Objective</h2>
+          <p class="objective-text">
+            To become a professional Full Stack Developer with strong frontend and backend development skills.
+          </p>
+        </section>
+
+        <section class="card section-card tilt-card" id="education" aria-labelledby="education-heading">
+          <h2 id="education-heading" class="section-title">Education</h2>
+          <p class="edu-degree">B.Sc. Computer Science</p>
+          <p class="edu-meta">Undergraduate Student</p>
+          <p class="edu-meta">Devakottai, Tamil Nadu, India</p>
+        </section>
+
+        <section class="card section-card tilt-card" aria-labelledby="info-heading">
+          <h2 id="info-heading" class="section-title">Profile Info</h2>
+          <dl class="info-list">
+            <div class="info-row">
+              <dt>Name</dt>
+              <dd>Priyatharshini.S</dd>
+            </div>
+            <div class="info-row">
+              <dt>Focus</dt>
+              <dd>Full Stack Development</dd>
+            </div>
+            <div class="info-row">
+              <dt>Location</dt>
+              <dd>Devakottai, Tamil Nadu</dd>
+            </div>
+            <div class="info-row">
+              <dt>Skills</dt>
+              <dd>6 Core Technologies</dd>
+            </div>
+          </dl>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer container">
+    <p>Priyatharshini.S · Aspiring Full Stack Developer · Devakottai, Tamil Nadu, India</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
