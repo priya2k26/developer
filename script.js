@@ -45,4 +45,18 @@
       });
     });
   }
+  // Contact form preview feedback
+  const contactForm = document.getElementById("contactForm");
+  const contactStatus = document.getElementById("contactStatus");
+
+  if (contactForm && contactStatus) {
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const sender = String(new FormData(contactForm).get("name") || "").trim();
+      contactStatus.textContent = sender
+        ? `Thanks, ${sender}! Your message is ready to send once connected to a backend.`
+        : "Your message is ready to send once connected to a backend.";
+      contactForm.reset();
+    });
+  }
 })();
